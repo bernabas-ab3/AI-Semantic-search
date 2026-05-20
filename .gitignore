@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+embeddings/*.npy
+embeddings/document_metadata.csv
+streamlit*.log
