@@ -34,8 +34,6 @@ AI-Semantic-Search/
 ├── data/
 │   ├── relevance_judgments.csv
 │   └── sample_documents.csv
-├── docs/
-│   └── presentation_report.md
 ├── embeddings/
 │   └── .gitkeep
 └── src/
